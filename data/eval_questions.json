@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What is the difference between ETL and ELT?",
+    "gold_doc": "etl_elt.md"
+  },
+  {
+    "question": "How do I undo my last commit but keep my changes?",
+    "gold_doc": "git.md"
+  },
+  {
+    "question": "Which SQL clause filters groups after aggregation?",
+    "gold_doc": "sql_basics.md"
+  },
+  {
+    "question": "How should missing values be handled in a dataset?",
+    "gold_doc": "data_cleaning.md"
+  },
+  {
+    "question": "What does dbt do inside the warehouse?",
+    "gold_doc": "dbt.md"
+  },
+  {
+    "question": "How are Airflow pipelines scheduled and retried?",
+    "gold_doc": "airflow.md"
+  },
+  {
+    "question": "What are producers and consumers in Kafka?",
+    "gold_doc": "data_ingestion.md"
+  },
+  {
+    "question": "Why does a transformer need positional encoding?",
+    "gold_doc": "transformer_attention.md"
+  },
+  {
+    "question": "How does retrieval augmented generation reduce hallucination?",
+    "gold_doc": "rag_overview.md"
+  },
+  {
+    "question": "When is accuracy a misleading metric?",
+    "gold_doc": "ml_evaluation.md"
+  },
+  {
+    "question": "Which chart should I use to show a trend over time?",
+    "gold_doc": "data_visualization.md"
+  },
+  {
+    "question": "What is a Docker container and why does it help reproducibility?",
+    "gold_doc": "mlops_docker.md"
+  },
+  {
+    "question": "How do I detect outliers with the IQR rule?",
+    "gold_doc": "data_cleaning.md"
+  },
+  {
+    "question": "What separates storage from compute in Snowflake?",
+    "gold_doc": "data_warehouse_snowflake.md"
+  },
+  {
+    "question": "How do I drop duplicate rows in pandas?",
+    "gold_doc": "pandas.md"
+  },
+  {
+    "question": "What is a window function like RANK used for?",
+    "gold_doc": "sql_basics.md"
+  },
+  {
+    "question": "Which approach keeps raw data and processes it after loading?",
+    "gold_doc": "etl_elt.md"
+  },
+  {
+    "question": "How can I see who changed what in my project over time?",
+    "gold_doc": "git.md"
+  },
+  {
+    "question": "What prevents the softmax in attention from saturating?",
+    "gold_doc": "transformer_attention.md"
+  },
+  {
+    "question": "How do I convert text columns to date values?",
+    "gold_doc": "pandas.md"
+  },
+  {
+    "question": "Which tool defines tasks and their dependencies as a graph with no loops?",
+    "gold_doc": "airflow.md"
+  },
+  {
+    "question": "How can I automatically check that a column has no duplicates or nulls?",
+    "gold_doc": "dbt.md"
+  },
+  {
+    "question": "Which servers store streaming messages?",
+    "gold_doc": "data_ingestion.md"
+  },
+  {
+    "question": "How do I pay only for the compute I use in a cloud warehouse?",
+    "gold_doc": "data_warehouse_snowflake.md"
+  }
+]

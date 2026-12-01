@@ -1,0 +1,6 @@
+numpy>=1.24
+scikit-learn>=1.3
+requests>=2.31
+pypdf>=4.0
+sentence-transformers>=2.7   # only needed for the default --embedder sbert
+pytest>=7.4                  # only needed to run the tests
